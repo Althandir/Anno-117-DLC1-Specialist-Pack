@@ -157,11 +157,11 @@
     {
       "default": "-100"
     },
-    "ConsumptionModifier_Legendary_NonBoosted":
+    "AreaEffect_ConsumptionModifier_Legendary_NonBoosted":
     {
       "default": "-20.0"
     },
-    "ConsumptionModifier_Legendary_Boosted":
+    "AreaEffect_ConsumptionModifier_Legendary_Boosted":
     {
       "default": "-30.0"
     }
