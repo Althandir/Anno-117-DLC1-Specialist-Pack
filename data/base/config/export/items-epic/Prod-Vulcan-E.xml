@@ -64,7 +64,7 @@
                 </Buff>
                 <FactoryUpgrade>
                   <ProductivityUpgrade>
-                    <Value><ModValue Insert="$Productivity_VulcanOther"/></Value>
+                    <Value><ModValue Insert="$Productivity_AllVulcan_Epic"/></Value>
                     <Percental>1</Percental>
                   </ProductivityUpgrade>
                 </FactoryUpgrade>
