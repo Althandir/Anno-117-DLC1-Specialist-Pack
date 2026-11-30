@@ -164,7 +164,7 @@
               </Prestige>
               <Belief>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
@@ -278,7 +278,7 @@
               </Prestige>
               <Belief>
                 <AmountOrPercent>
-                  <Value>3</Value>
+                  <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
