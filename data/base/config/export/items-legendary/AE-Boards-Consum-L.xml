@@ -158,7 +158,7 @@
             <AdditionalAttributes>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>0.5</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
@@ -278,7 +278,7 @@
             <AdditionalAttributes>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
