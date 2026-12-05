@@ -70,12 +70,12 @@
                             </Item>
                         </ChangeNeedAttributesOf>
                         <AdditionalNeedAttributes>
-                            <Money>
+                            <Prestige>
                                 <AmountOrPercent>
-                                    <Value>1</Value>
+                                    <Value>2</Value>
                                     <Percental>0</Percental>
                                 </AmountOrPercent>
-                            </Money>
+                            </Prestige>
                             <Belief>
                                 <AmountOrPercent>
                                     <Value>2</Value>
