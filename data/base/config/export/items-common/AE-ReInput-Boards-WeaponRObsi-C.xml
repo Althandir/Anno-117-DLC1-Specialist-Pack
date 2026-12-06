@@ -65,7 +65,6 @@
                 </BuildingUpgrade>
                 <Buff>
                     <SourceCategory>Item</SourceCategory>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                 </Buff>
                 <FactoryUpgrade>
                     <ReplaceInputs>
@@ -101,7 +100,6 @@
                             <GUID>43097</GUID>
                         </Item>
                     </Targets>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                     <HideInGovernorsBar>1</HideInGovernorsBar>
                 </Effect>
                 <Text>
@@ -135,8 +133,7 @@
                 </BuildingUpgrade>
                 <Buff>
                     <SourceCategory>Adjacency</SourceCategory>
-                    <IsStackable>0</IsStackable>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
+                    <IsStackable>1</IsStackable>
                 </Buff>
             </Values>
         </Asset>

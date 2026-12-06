@@ -65,7 +65,6 @@
                 </BuildingUpgrade>
                 <Buff>
                     <SourceCategory>Item</SourceCategory>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                 </Buff>
             </Values>
         </Asset>
@@ -93,7 +92,6 @@
                             <GUID>43097</GUID>
                         </Item>
                     </Targets>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                     <HideInGovernorsBar>1</HideInGovernorsBar>
                 </Effect>
                 <Text>
