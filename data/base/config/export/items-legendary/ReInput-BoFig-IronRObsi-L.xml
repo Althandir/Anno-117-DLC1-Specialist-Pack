@@ -114,7 +114,7 @@
                 <FactoryUpgrade>
                     <ProductivityUpgrade>
                         <Value><ModValue Insert="$Productivity_BoFig-L"/></Value>
-                        <Percental>1</Percental>
+                        <Percental>0</Percental>
                     </ProductivityUpgrade>
                     <ReplaceInputs>
                         <Item>
@@ -146,7 +146,7 @@
                 <FactoryUpgrade>
                     <ProductivityUpgrade>
                         <Value><ModValue Insert="$Productivity_BoFig-L_Boosted"/></Value>
-                        <Percental>1</Percental>
+                        <Percental>0</Percental>
                     </ProductivityUpgrade>
                     <ReplaceInputs>
                         <Item>
