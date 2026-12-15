@@ -163,7 +163,7 @@
     },
     "AreaEffect_ConsumptionModifier_Legendary_Boosted":
     {
-      "default": "-30.0"
+      "default": "-45.0"
     }
 
   }
