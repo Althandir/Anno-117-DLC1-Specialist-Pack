@@ -80,89 +80,107 @@
     },
     "TradePrice_Common":
     {
-      "label":"Controlls the Tradeprice for Common Items. INFO: For Obsidian Costs multiply the value with: ~0.00595 and round it. Example 5000*0.00595=~30",
+      "label":"Tradeprice for Common Items.\nINFO: For Obsidian Costs multiply the value with: ~0.00595 and round it. Example 5000*0.00595=~30",
       "default": "1250"
     },
     "TradePrice_Rare":
     {
+      "label": "Tradeprice Rare Specialists",
       "default": "12500"
     },
     "TradePrice_Epic":
     {
+      "label": "Tradeprice Epic Specialists",
       "default": "21840"
     },
     "TradePrice_Legendary":
     {
+      "label": "Tradeprice Legendary Specialists",
       "default": "33600"
     },
     "Productivity_AllVulcan_Epic":
     {
+      "label": "Productivity Value of All Vulcan Chain Specialist",
       "default": "35"
     },
     "Productivity_CoalMine-L_NonBoosted":
     {
+      "label": "(Non-Boosted) Productivity Value of Legendary Coalmine Specialist",
       "default": "50"
     },
     "Productivity_CoalMine-L_Boosted":
     {
+      "label": "(Boosted) Productivity Value of Legendary Coalmine Specialist",
       "default": "125"
-    },
-    "Productivity_BoFig-L":
-    {
-      "default": "25"
-    },
-    "Productivity_BoFig-L_Boosted":
-    {
-      "default": "60"
-    },
-    "Productivity_AE-R":
-    {
-      "default": "-15"
     },
     "MaintenanceFactorUpgrade_CoalMine-L_Boosted":
     {
+      "label": "(Boosted) Maintenance Value of Legendary Coalmine Specialist",
       "default": "-80"
     },
     "WorkforceFactorUpgrade_CoalMine-L_Boosted":
     {
+      "label": "(Boosted) Workforce Value of Legendary Coalmine Specialist",
       "default": "-80"
+    },
+    "Productivity_BoFig-L":
+    {
+      "label": "(Non-Boosted) Productivity Value of Legendary Figures&Boardgames Specialist",
+      "default": "25"
+    },
+    "Productivity_BoFig-L_Boosted":
+    {
+      "label": "(Boosted) Productivity Value of Legendary Figures&Boardgames Specialist",
+      "default": "60"
+    },
+    "Productivity_AE-R":
+    {
+      "label": "Productivity Value of Rare Figures&Boardgames Areaeffect Specialist",
+      "default": "-15"
     },
     "MaintenanceFactorUpgrade_FuelConsumer-E":
     {
+      "label": "Maintenance Value of Epic All-FuelConsumer Specialist",
       "default": "-80"
     },
     "WorkforceFactorUpgrade_FuelConsumer-E":
     {
+      "label": "Workforce Value of Epic All-FuelConsumer Specialist",
       "default": "-40"
     },
     "ShrineDeity_Rare_BuffValue":
     {
-      "label": "Value for all Buff granted by Rare Shrine Specialists. Info: Value is Doubled for Deities only giving one Attribute (e.g Mercury's Shrine Buff)",
+      "label": "Attribute Value of Rare Shrine Specialist \nInfo: Doubled for single Attribute",
       "default": "0.5"
     },
     "ShrineDeity_Legendary_BuffValue_NonBoosted":
     {
-      "label": "Value for all Buff granted by Legendary Shrine Specialists. Info: Value is Doubled for Deities only giving one Attribute (e.g Mercury's Shrine Buff)",
+      "label": "(Non-Boosted) Attribute Value of Legendary Shrine Specialist \nInfo: Doubled for single Attribute",
       "default": "0.5"
     },
     "ShrineDeity_Legendary_BuffValue_Boosted":
     {
+      "label": "(Boosted) Attribute Value of Legendary Shrine Specialist \nInfo: Doubled for single Attribute",
       "default": "1.0"
     },
-    "ShrineDeity_Legendary_MaintenanceBuff_NonBoosted":
+    "ShrineDeity_Legendary_BeliefBuffValue_Boosted":
     {
-      "default": "-50"
+      "label": "(Boosted) Belief Value of Legendary Shrine Specialist",
+      "default": "1"
     },
-    "ShrineDeity_Legendary_MaintenanceBuff_Boosted":
+    "ShrineDeity_Legendary_PrestigeBuffValue_Boosted":
     {
-      "default": "-100"
+      "label": "(Boosted) Prestige Value of Legendary Shrine Specialist",
+      "default": "1"
     },
     "AreaEffect_ConsumptionModifier_Legendary_NonBoosted":
     {
+      "label": "(Non-Boosted) Consumption Reduction Value for Legendary Areaeffect Specialists",
       "default": "-20.0"
     },
     "AreaEffect_ConsumptionModifier_Legendary_Boosted":
     {
+      "label": "(Boosted) Consumption Reduction Value for Legendary Areaeffect Specialists",
       "default": "-45.0"
     }
 
