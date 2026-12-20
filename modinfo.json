@@ -181,7 +181,7 @@
     "AreaEffect_ConsumptionModifier_Legendary_Boosted":
     {
       "label": "(Boosted) Consumption Reduction Value for Legendary Areaeffect Specialists",
-      "default": "-45.0"
+      "default": "-40.0"
     }
 
   }
